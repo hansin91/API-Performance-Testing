@@ -1,8 +1,5 @@
 import { check } from "k6";
 import { getUsers, login } from "../helper/index.js";
-import { handleSummary } from "../report/generateReport.js";
-
-export { handleSummary };
 
 export const options = {
   stages: [
